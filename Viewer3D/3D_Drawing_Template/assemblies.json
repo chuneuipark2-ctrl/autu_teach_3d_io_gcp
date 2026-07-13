@@ -1,0 +1,5 @@
+{
+  "//": "[TP2-PORT] 드롭인 대기용 빈 카탈로그. TP2 CAD 준비 시 assemblies 배열을 채우세요. 스키마는 README_DROPIN.md 참고.",
+  "overviewModel": "srm_overview.glb",
+  "assemblies": []
+}

@@ -1,0 +1,14 @@
+<Page x:Class="gcp_Wpf.Page3DIO"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:ctl="clr-namespace:gcp_Wpf.Controls"
+      mc:Ignorable="d"
+      d:DesignHeight="720" d:DesignWidth="1280"
+      Title="Page3DIO" Background="#FF1F1F1F">
+  <!-- [TP2-PORT] 3D IO 뷰어(WebView2) 호스트 페이지. 실제 렌더/IO 매핑은 Dio3DViewer 컨트롤이 담당. -->
+  <Grid>
+    <ctl:Dio3DViewer x:Name="viewer3d"/>
+  </Grid>
+</Page>

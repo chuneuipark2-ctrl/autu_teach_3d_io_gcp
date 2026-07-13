@@ -1,0 +1,15 @@
+{
+  "//": "[TP2-PORT] 예시 카탈로그. 실제 사용 시 assemblies.json 으로 복사·수정하세요.",
+  "overviewModel": "srm_overview.glb",
+  "assemblies": [
+    {
+      "id": "carriage",
+      "label": "캐리지",
+      "drawingNo": "TP2-CARRIAGE-0001",
+      "detailModel": "assemblies/Carriage/Carriage.glb",
+      "ioManifest": "assemblies/Carriage/io_manifest.json",
+      "camera": { "pos": [1200, 900, 1600], "target": [0, 300, 0] },
+      "signalKeys": [ "FCL1", "FCR1", "GWL1", "GWR1", "LDU", "LDD", "LHP", "DSTL1", "DSTR1" ]
+    }
+  ]
+}
